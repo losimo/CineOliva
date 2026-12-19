@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability · Vulnerabilitat · Vulnerabilidad
+    url: https://github.com/losimo/CineOliva/security/advisories/new
+    about: Do not open a public issue. Report it privately here, or see SECURITY.md for the other channels.
+  - name: Idea, question or translation · Idea, dubte o traducció · Idea, duda o traducción
+    url: https://github.com/losimo/CineOliva/issues/new
+    about: Open a blank issue and describe it in your own words. There is no form for this on purpose.

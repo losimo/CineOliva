@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>                 <string>Descarregador de vídeos</string>
+    <key>CFBundleDisplayName</key>          <string>Descarregador de vídeos</string>
+    <key>CFBundleIdentifier</key>           <string>cat.cineoliva.descarregador</string>
+    <key>CFBundleExecutable</key>           <string>Descarregador</string>
+    <key>CFBundleIconFile</key>             <string>AppIcon</string>
+    <key>CFBundlePackageType</key>          <string>APPL</string>
+    <key>CFBundleShortVersionString</key>   <string>__VERSION__</string>
+    <key>CFBundleVersion</key>              <string>__VERSION__</string>
+    <key>CFBundleDevelopmentRegion</key>    <string>en</string>
+    <key>CFBundleLocalizations</key>
+    <array><string>ca</string><string>en</string><string>es</string><string>fr</string><string>de</string><string>it</string><string>pt</string><string>ru</string><string>zh-Hans</string><string>ja</string><string>ko</string><string>hi</string><string>id</string><string>vi</string><string>tr</string><string>ar</string><string>fa</string><string>sw</string></array>
+    <key>LSMinimumSystemVersion</key>       <string>13.0</string>
+    <key>LSApplicationCategoryType</key>    <string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key>      <true/>
+    <key>NSHumanReadableCopyright</key>     <string>github.com/losimo/CineOliva</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>Per guardar-hi els vídeos i els àudios que descarreguis.</string>
+</dict>
+</plist>

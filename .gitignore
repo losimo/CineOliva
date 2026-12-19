@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Compilacions (els executables es publiquen com a Release de GitHub, no dins del codi)
+*.exe
+*.zip
+macos/.build/
+macos/dist/
+windows/bin-build/
+**/bin/
+**/obj/

@@ -1,0 +1,81 @@
+name: Bug report · Informe d'error · Informe de error
+description: Something in the app does not work as it should
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. You can write in English, Catalan or Spanish.
+
+        **If a YouTube download fails:** close the app and open it again first. That updates
+        yt-dlp, and an old yt-dlp explains most YouTube failures.
+
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: It is in the window title, for example "Descarregador de vídeos 1.1.0".
+      placeholder: "1.1.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon, M1 or later)
+        - macOS (Intel)
+    validations:
+      required: true
+
+  - type: input
+    id: system-version
+    attributes:
+      label: System version
+      description: "Windows: Settings → System → About. Mac:  → About This Mac."
+      placeholder: "Windows 11 24H2 / macOS 15.2"
+
+  - type: dropdown
+    id: when
+    attributes:
+      label: When does it happen?
+      options:
+        - When the app opens, while it checks or installs the dependencies
+        - When adding links, or while the title is being looked up
+        - While downloading
+        - Somewhere else
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, and what the app did instead. If you can, give the link that fails (only if it is public).
+    validations:
+      required: true
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Copy the log from the bottom of the window, or attach the log file:
+
+        - Windows: `%LOCALAPPDATA%\DescarregadorVideos\errors.log`
+        - Mac: `~/Library/Logs/CineOliva/descarregador.log`
+
+        The log shows your user name in folder paths (`C:\Users\<name>`, `/Users/<name>`).
+        Replace it if you prefer.
+      render: text
+
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Before you send
+      options:
+        - label: I closed and reopened the app, so yt-dlp is up to date
+        - label: I am using the latest release, or I said above which version I am using

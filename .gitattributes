@@ -1,0 +1,19 @@
+# Normalitza els salts de línia al repositori...
+* text=auto
+
+# ...però Windows els necessita CRLF: PowerShell 5.1 i cmd.exe poden fallar amb LF
+*.ps1  text eol=crlf
+*.bat  text eol=crlf
+*.cs   text eol=crlf
+*.csproj text eol=crlf
+*.manifest text eol=crlf
+
+# Scripts de macOS: sempre LF
+*.sh   text eol=lf
+*.py   text eol=lf
+*.swift text eol=lf
+
+# Binaris
+*.ico  binary
+*.icns binary
+*.png  binary

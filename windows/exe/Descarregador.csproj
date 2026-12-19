@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Compila DescarregadorVideos.exe per a .NET Framework 4.8 (ja inclòs a Windows 11),
+       també des de macOS/Linux gràcies als paquets de "reference assemblies". -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>DescarregadorVideos</AssemblyName>
+    <RootNamespace>Descarregador</RootNamespace>
+    <ApplicationIcon>icona.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.PowerShell.5.1.ReferenceAssemblies" Version="1.0.0" PrivateAssets="all" ExcludeAssets="runtime" />
+    <Reference Include="System.Windows.Forms" />
+    <EmbeddedResource Include="..\DescarregadorVideos.ps1" LogicalName="DescarregadorVideos.ps1" />
+  </ItemGroup>
+</Project>

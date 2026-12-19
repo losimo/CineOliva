@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Eina de desenvolupament: comprova la sintaxi d'un .ps1 amb l'analitzador oficial de PowerShell -->
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><Nullable>disable</Nullable><ImplicitUsings>disable</ImplicitUsings></PropertyGroup>
+  <ItemGroup><PackageReference Include="System.Management.Automation" Version="7.4.6" /></ItemGroup>
+</Project>
