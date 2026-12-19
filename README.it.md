@@ -18,6 +18,7 @@ Si basa su [yoinks](https://github.com/pablostanley/yoinks) e sul suo motore, [y
 - Scegli una **cartella** per ogni riga, oppure una per tutte. Se resta vuota, i file vanno in **Download**.
 - I link di YouTube si puliscono da soli: `…watch?v=XXXX&list=…&index=3` diventa `…watch?v=XXXX`.
 - **I link copiati si aggiungono da soli.** Mentre l'app è aperta, ogni link video che copi da YouTube, Vimeo, TikTok, Instagram, X e altri siti noti entra direttamente nell'elenco. Gli altri link non vengono aggiunti da soli, così l'elenco resta pulito, ma puoi sempre incollarli a mano. Puoi disattivarlo con la casella **Aggiungi i link copiati**.
+- **Ti avvisa quando c'è una nuova versione.** All'avvio l'app controlla su GitHub; se ce n'è una più recente, compare un link in fondo alla finestra. Non scarica né cambia nulla da sola.
 - La stessa app, con lo stesso funzionamento, su Windows 11 e su macOS (Apple Silicon e Intel).
 
 ## Scaricare
@@ -62,7 +63,7 @@ Tutto viene scaricato dalla fonte ufficiale. yt-dlp si aggiorna ogni volta che a
 | Scegliere la cartella | Un nome (`Concerti`) crea `Download/Concerti`. Un percorso completo (`D:\Video`, `/Volumes/Disco/Video`) viene usato così com'è. |
 | Scaricare | **Descarregar** (scarica). La colonna **Estat** (stato) mostra la percentuale, la velocità e il risultato. |
 
-> Su Mac l'app usa la lingua del sistema. Su Windows per ora è in catalano (le traduzioni arriveranno con la prossima versione), per questo i nomi dei pulsanti in questa tabella sono quelli catalani.
+> Su Mac l'app usa la lingua del sistema. Su Windows per ora è in catalano (le traduzioni arriveranno in una versione successiva), per questo i nomi dei pulsanti in questa tabella sono quelli catalani.
 
 > **Video 4K su Mac:** la massima qualità di YouTube è spesso AV1 o VP9, che QuickTime non sempre riesce ad aprire. Usa [IINA](https://iina.io) o [VLC](https://www.videolan.org).
 

@@ -8,7 +8,7 @@ CineOliva downloads and runs other programs on the user's computer (Node.js, yoi
 
 | Version | Security support |
 |---|---|
-| 1.2.x (latest release) | Yes |
+| 1.3.x (latest release) | Yes |
 | Earlier versions | No |
 
 ## How to report a vulnerability

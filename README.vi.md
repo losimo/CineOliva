@@ -17,6 +17,7 @@ Xây dựng trên [yoinks](https://github.com/pablostanley/yoinks) · [yt-dlp](h
 - Chọn **thư mục** cho từng dòng hoặc một thư mục chung. Để trống thì tệp sẽ vào **Tải về**.
 - Liên kết YouTube được tự làm gọn: `…watch?v=XXXX&list=…&index=3` thành `…watch?v=XXXX`.
 - **Liên kết đã sao chép tự được thêm.** Khi ứng dụng đang mở, mọi liên kết video bạn sao chép từ YouTube, Vimeo, TikTok, Instagram, X và các trang quen thuộc khác sẽ vào thẳng danh sách. Các liên kết khác không tự thêm để danh sách gọn gàng, nhưng bạn vẫn dán tay được.
+- **Báo khi có phiên bản mới.** Khi mở, ứng dụng kiểm tra trên GitHub; nếu có phiên bản mới hơn, một liên kết sẽ hiện ở cuối cửa sổ. Ứng dụng không tự tải hay thay đổi gì.
 - Cùng một ứng dụng cho Windows 11 và macOS (Apple Silicon và Intel).
 
 ## Tải về
@@ -55,7 +56,7 @@ Nếu vẫn không được, hãy [mở một issue](https://github.com/losimo/C
 
 ## Ngôn ngữ
 
-Ứng dụng (trên Mac) và trang này có 18 ngôn ngữ. Bản dịch được làm để đến với nhiều người hơn và giúp việc sử dụng dễ dàng hơn, chứ không phải một công việc đã hoàn chỉnh: chúng tôi luôn chào đón góp ý, chỉnh sửa và những người bản ngữ muốn phụ trách một ngôn ngữ. Xem [Contributing](CONTRIBUTING.md#translations). Trên Windows, ứng dụng tạm thời vẫn bằng tiếng Catalan; bản dịch sẽ có ở phiên bản tiếp theo.
+Ứng dụng (trên Mac) và trang này có 18 ngôn ngữ. Bản dịch được làm để đến với nhiều người hơn và giúp việc sử dụng dễ dàng hơn, chứ không phải một công việc đã hoàn chỉnh: chúng tôi luôn chào đón góp ý, chỉnh sửa và những người bản ngữ muốn phụ trách một ngôn ngữ. Xem [Contributing](CONTRIBUTING.md#translations). Trên Windows, ứng dụng tạm thời vẫn bằng tiếng Catalan; bản dịch sẽ có ở một phiên bản sau.
 
 ## Sử dụng hợp pháp
 

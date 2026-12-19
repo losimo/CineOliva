@@ -669,7 +669,7 @@ $Error.Clear()
 $font = New-Object System.Drawing.Font('Segoe UI', 9.5)
 
 $form = New-Object System.Windows.Forms.Form
-$script:AppVersion = '1.2.0'   # canvia-ho també a exe/Launcher.cs i ../macos/Sources/Descarregador/App.swift
+$script:AppVersion = '1.3.0'   # canvia-ho també a exe/Launcher.cs i ../macos/Sources/Descarregador/App.swift
 $form.Text = "Descarregador de vídeos $script:AppVersion (yoinks · yt-dlp)"
 $form.Size = New-Object System.Drawing.Size(1100, 720)
 $form.MinimumSize = New-Object System.Drawing.Size(800, 500)

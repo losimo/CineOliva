@@ -17,6 +17,7 @@ Altyapısı: [yoinks](https://github.com/pablostanley/yoinks) · [yt-dlp](https:
 - Her satır için ya da hepsi için bir **klasör** seçin. Boş kalırsa dosyalar **İndirilenler**'e gider.
 - YouTube bağlantıları kendiliğinden temizlenir: `…watch?v=XXXX&list=…&index=3` → `…watch?v=XXXX`.
 - **Kopyalanan bağlantılar kendiliğinden eklenir.** Uygulama açıkken YouTube, Vimeo, TikTok, Instagram, X ve diğer bilinen sitelerden kopyaladığınız her video bağlantısı doğrudan listeye girer. Liste temiz kalsın diye diğer bağlantılar kendiliğinden eklenmez, ama onları elle yapıştırabilirsiniz.
+- **Yeni sürüm çıktığında haber verir.** Uygulama açılışta GitHub'ı kontrol eder; daha yeni bir sürüm varsa pencerenin altında bir bağlantı görünür. Kendi başına hiçbir şey indirmez ya da değiştirmez.
 - Windows 11 ve macOS (Apple Silicon ve Intel) için aynı uygulama.
 
 ## İndir
@@ -55,7 +56,7 @@ Hâlâ çalışmıyorsa [bir issue açın](https://github.com/losimo/CineOliva/i
 
 ## Diller
 
-Uygulama (Mac'te) ve bu sayfa 18 dilde kullanılabilir. Çeviriler daha çok insana ulaşmak ve kullanımı kolaylaştırmak için yapıldı, bitmiş bir iş olarak değil: öneri ve düzeltmelere, ayrıca bir dilin sorumluluğunu almak isteyen anadili konuşanlara açığız. Bkz. [Contributing](CONTRIBUTING.md#translations). Windows'ta uygulama şimdilik Katalanca; çeviriler bir sonraki sürümde gelecek.
+Uygulama (Mac'te) ve bu sayfa 18 dilde kullanılabilir. Çeviriler daha çok insana ulaşmak ve kullanımı kolaylaştırmak için yapıldı, bitmiş bir iş olarak değil: öneri ve düzeltmelere, ayrıca bir dilin sorumluluğunu almak isteyen anadili konuşanlara açığız. Bkz. [Contributing](CONTRIBUTING.md#translations). Windows'ta uygulama şimdilik Katalanca; çeviriler ilerideki bir sürümde gelecek.
 
 ## Yasal kullanım
 

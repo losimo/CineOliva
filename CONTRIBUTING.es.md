@@ -76,7 +76,7 @@ open -n "macos/dist/Descarregador de vídeos.app" --args -AppleLanguages '(fr)'
 
 Para rehacer la captura del README (añade unos cuantos vídeos Creative Commons, los descarga en `~/Downloads/CineOliva` y guarda la ventana): añade `-CineOlivaCaptura "$PWD/docs/captures/fr.png"`.
 
-**Windows.** De momento la app de Windows solo está en catalán. La próxima versión leerá los mismos archivos `lang/*.strings`, así que una traducción hecha para el Mac también servirá para Windows.
+**Windows.** De momento la app de Windows solo está en catalán. Una versión posterior leerá los mismos archivos `lang/*.strings`, así que una traducción hecha para el Mac también servirá para Windows.
 
 **El README.** Cada idioma tiene su `README.<código>.md`. Las correcciones son bienvenidas como pull request; si un cambio del README inglés aún no está en el tuyo, dilo en la pull request.
 

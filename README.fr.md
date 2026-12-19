@@ -18,6 +18,7 @@ Elle s'appuie sur [yoinks](https://github.com/pablostanley/yoinks) et son moteur
 - Choisissez un **dossier** par ligne, ou un seul pour toutes. S'il reste vide, les fichiers vont dans **Téléchargements**.
 - Les liens YouTube se nettoient tout seuls : `…watch?v=XXXX&list=…&index=3` devient `…watch?v=XXXX`.
 - **Les liens copiés s'ajoutent tout seuls.** Tant que l'application est ouverte, chaque lien vidéo que vous copiez depuis YouTube, Vimeo, TikTok, Instagram, X et d'autres sites connus entre directement dans la liste. Les autres liens ne s'ajoutent pas tout seuls, pour garder la liste propre, mais vous pouvez toujours les coller à la main. Vous pouvez le désactiver avec la case **Ajouter les liens copiés**.
+- **Elle vous prévient quand une nouvelle version sort.** À l'ouverture, l'application consulte GitHub ; s'il existe une version plus récente, un lien apparaît en bas de la fenêtre. Elle ne télécharge ni ne modifie rien d'elle-même.
 - La même application, avec le même fonctionnement, sur Windows 11 et sur macOS (Apple Silicon et Intel).
 
 ## Télécharger
@@ -62,7 +63,7 @@ Tout est téléchargé depuis sa source officielle. yt-dlp se met à jour à cha
 | Choisir le dossier | Un nom (`Concerts`) crée `Téléchargements/Concerts`. Un chemin complet (`D:\Vidéos`, `/Volumes/Disque/Vidéos`) est utilisé tel quel. |
 | Télécharger | **Descarregar** (télécharger). La colonne **Estat** (état) affiche le pourcentage, la vitesse et le résultat. |
 
-> Sur Mac, l'application utilise la langue du système. Sous Windows, elle est pour l'instant en catalan (les traductions arrivent dans la prochaine version) : les noms des boutons de ce tableau sont donc en catalan.
+> Sur Mac, l'application utilise la langue du système. Sous Windows, elle est pour l'instant en catalan (les traductions arriveront dans une version ultérieure) : les noms des boutons de ce tableau sont donc en catalan.
 
 > **Vidéos 4K sur Mac :** la meilleure qualité de YouTube est souvent en AV1 ou VP9, que QuickTime ne sait pas toujours lire. Utilisez [IINA](https://iina.io) ou [VLC](https://www.videolan.org).
 

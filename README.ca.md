@@ -18,6 +18,7 @@ Fa servir [yoinks](https://github.com/pablostanley/yoinks) i el seu motor, [yt-d
 - Pots triar una **carpeta** per a cada fila o una per a totes. Si la deixes buida, es guarda a **Descàrregues**.
 - Les URL de YouTube es netegen soles: `…watch?v=XXXX&list=…&index=3` queda com `…watch?v=XXXX`.
 - **Els enllaços copiats s'afegeixen sols.** Mentre l'aplicació és oberta, cada enllaç de vídeo que copiïs de YouTube, Vimeo, TikTok, Instagram, X i altres webs conegudes entra directament a la llista. Els altres enllaços no s'afegeixen sols, perquè la llista no s'embruti, però els pots continuar enganxant a mà. Ho pots desactivar amb la casella **Afegir els enllaços copiats**.
+- **T'avisa quan hi ha una versió nova.** En obrir-se, l'app ho consulta a GitHub; si n'hi ha una de més nova, surt un enllaç al peu de la finestra. No baixa ni canvia res tota sola.
 - La mateixa aplicació, amb el mateix funcionament, a Windows 11 i a macOS (Apple Silicon i Intel).
 
 ## Baixar

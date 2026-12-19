@@ -2,10 +2,11 @@
 
 Every release, newest first, a few lines each. Windows and macOS share the version number.
 
-## Unreleased (next: 1.3.0)
+## 1.3.0 (2026-12-19)
 
 - **New: notice of new versions.** On start-up the app asks GitHub which version is the latest. If there is a newer one, a highlighted link appears in the footer ("⬆ New version X: download it") and a line in the log; it opens the release page, with the downloads and what is new. It does not download or replace anything by itself, and it sends nothing about you or your downloads. Without a connection it says nothing.
 - The Mac zip keeps the same name in every release (`Descarregador-de-videos-macOS.zip`), so `releases/latest/download/…` links always point to the newest version.
+- If you have 1.2.0 or earlier, download this version by hand once: those versions do not have the notice yet.
 
 ## 1.2.0 (2026-12-19)
 

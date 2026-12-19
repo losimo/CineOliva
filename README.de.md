@@ -18,6 +18,7 @@ Sie basiert auf [yoinks](https://github.com/pablostanley/yoinks) und dessen Moto
 - Einen **Ordner** pro Zeile oder einen für alle wählen. Bleibt er leer, landen die Dateien in **Downloads**.
 - YouTube-Links werden automatisch bereinigt: aus `…watch?v=XXXX&list=…&index=3` wird `…watch?v=XXXX`.
 - **Kopierte Links landen von selbst in der Liste.** Solange die App geöffnet ist, kommt jeder Video-Link, den Sie bei YouTube, Vimeo, TikTok, Instagram, X und anderen bekannten Websites kopieren, direkt in die Liste. Andere Links werden nicht automatisch hinzugefügt, damit die Liste sauber bleibt, Sie können sie aber weiterhin von Hand einfügen. Abschalten lässt sich das mit dem Kästchen **Kopierte Links hinzufügen**.
+- **Sie meldet neue Versionen.** Beim Start fragt die App bei GitHub nach; gibt es eine neuere Version, erscheint unten im Fenster ein Link. Sie lädt und ändert nichts von selbst.
 - Dieselbe App mit demselben Verhalten unter Windows 11 und macOS (Apple Silicon und Intel).
 
 ## Herunterladen
@@ -62,7 +63,7 @@ Alles wird von der offiziellen Quelle geladen. yt-dlp aktualisiert sich bei jede
 | Den Ordner zu wählen | Ein Name (`Konzerte`) legt `Downloads/Konzerte` an. Ein vollständiger Pfad (`D:\Videos`, `/Volumes/Platte/Videos`) wird unverändert verwendet. |
 | Herunterzuladen | **Descarregar** (herunterladen). Die Spalte **Estat** (Status) zeigt Prozent, Geschwindigkeit und Ergebnis. |
 
-> Auf dem Mac verwendet die App die Systemsprache. Unter Windows ist sie vorerst auf Katalanisch (die Übersetzungen kommen mit der nächsten Version), deshalb stehen in dieser Tabelle die katalanischen Bezeichnungen.
+> Auf dem Mac verwendet die App die Systemsprache. Unter Windows ist sie vorerst auf Katalanisch (die Übersetzungen kommen mit einer späteren Version), deshalb stehen in dieser Tabelle die katalanischen Bezeichnungen.
 
 > **4K-Videos auf dem Mac:** Die beste Qualität bei YouTube ist oft AV1 oder VP9, die QuickTime nicht immer abspielen kann. Verwenden Sie [IINA](https://iina.io) oder [VLC](https://www.videolan.org).
 

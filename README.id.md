@@ -17,6 +17,7 @@ Dibangun di atas [yoinks](https://github.com/pablostanley/yoinks) · [yt-dlp](ht
 - Pilih **folder** untuk setiap baris atau satu untuk semuanya. Jika dikosongkan, berkas masuk ke **Unduhan**.
 - Tautan YouTube dibersihkan otomatis: `…watch?v=XXXX&list=…&index=3` menjadi `…watch?v=XXXX`.
 - **Tautan yang disalin masuk sendiri.** Selama aplikasi terbuka, setiap tautan video yang Anda salin dari YouTube, Vimeo, TikTok, Instagram, X, dan situs terkenal lainnya langsung masuk ke daftar. Tautan lain tidak ditambahkan otomatis agar daftar tetap rapi, tetapi tetap bisa ditempel manual.
+- **Memberi tahu saat ada versi baru.** Saat dibuka, aplikasi memeriksa GitHub; jika ada versi yang lebih baru, tautan muncul di bagian bawah jendela. Aplikasi tidak mengunduh atau mengubah apa pun sendiri.
 - Aplikasi yang sama untuk Windows 11 dan macOS (Apple Silicon dan Intel).
 
 ## Unduh
@@ -55,7 +56,7 @@ Jika masih tidak berhasil, [buka issue](https://github.com/losimo/CineOliva/issu
 
 ## Bahasa
 
-Aplikasi (di Mac) dan halaman ini tersedia dalam 18 bahasa. Terjemahan dibuat agar menjangkau lebih banyak orang dan memudahkan penggunaan, bukan sebagai pekerjaan yang sudah selesai: kami terbuka untuk masukan dan koreksi, serta penutur asli yang ingin bertanggung jawab atas suatu bahasa. Lihat [Contributing](CONTRIBUTING.md#translations). Di Windows, aplikasi untuk sementara masih berbahasa Katalan; terjemahannya hadir di versi berikutnya.
+Aplikasi (di Mac) dan halaman ini tersedia dalam 18 bahasa. Terjemahan dibuat agar menjangkau lebih banyak orang dan memudahkan penggunaan, bukan sebagai pekerjaan yang sudah selesai: kami terbuka untuk masukan dan koreksi, serta penutur asli yang ingin bertanggung jawab atas suatu bahasa. Lihat [Contributing](CONTRIBUTING.md#translations). Di Windows, aplikasi untuk sementara masih berbahasa Katalan; terjemahannya hadir di salah satu versi mendatang.
 
 ## Penggunaan yang sah
 

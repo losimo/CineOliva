@@ -4,7 +4,7 @@ import SwiftUI
 import AppKit
 
 enum AppInfo {
-    static let version = "1.2.0"          // canvia-ho també a windows/DescarregadorVideos.ps1 i windows/exe/Launcher.cs
+    static let version = "1.3.0"          // canvia-ho també a windows/DescarregadorVideos.ps1 i windows/exe/Launcher.cs
     static let name = "Descarregador de vídeos"
     static let githubURL = URL(string: "https://github.com/losimo/CineOliva")!
     static let coffeeURL = URL(string: "https://buymeacoffee.com/albertsimo")!

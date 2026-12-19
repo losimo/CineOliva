@@ -8,7 +8,7 @@ CineOliva descarga y ejecuta otros programas en el ordenador del usuario (Node.j
 
 | Versión | Soporte de seguridad |
 |---|---|
-| 1.2.x (última versión) | Sí |
+| 1.3.x (última versión) | Sí |
 | Versiones anteriores | No |
 
 ## Cómo informar de una vulnerabilidad

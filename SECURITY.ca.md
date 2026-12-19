@@ -8,7 +8,7 @@ CineOliva baixa i executa altres programes a l'ordinador de l'usuari (Node.js, y
 
 | Versió | Suport de seguretat |
 |---|---|
-| 1.2.x (última versió) | Sí |
+| 1.3.x (última versió) | Sí |
 | Versions anteriors | No |
 
 ## Com informar d'una vulnerabilitat

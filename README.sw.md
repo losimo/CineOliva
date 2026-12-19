@@ -17,6 +17,7 @@ Imejengwa juu ya [yoinks](https://github.com/pablostanley/yoinks) · [yt-dlp](ht
 - Chagua **folda** kwa kila safu au moja kwa zote. Ukiiacha tupu, faili zinaenda kwenye **Vipakuliwa**.
 - Viungo vya YouTube husafishwa vyenyewe: `…watch?v=XXXX&list=…&index=3` inakuwa `…watch?v=XXXX`.
 - **Viungo unavyonakili vinaongezwa vyenyewe.** Programu ikiwa wazi, kila kiungo cha video unachonakili kutoka YouTube, Vimeo, TikTok, Instagram, X na tovuti nyingine zinazojulikana kinaingia moja kwa moja kwenye orodha. Viungo vingine haviongezwi vyenyewe ili orodha ibaki safi, lakini unaweza kuvibandika mwenyewe.
+- **Inakujulisha toleo jipya linapotoka.** Inapofunguliwa, programu huangalia GitHub; ikiwa kuna toleo jipya zaidi, kiungo kinaonekana chini ya dirisha. Haipakui wala haibadilishi chochote yenyewe.
 - Programu ile ile kwa Windows 11 na macOS (Apple Silicon na Intel).
 
 ## Pakua
@@ -55,7 +56,7 @@ Ikiwa bado haifanyi kazi, [fungua issue](https://github.com/losimo/CineOliva/iss
 
 ## Lugha
 
-Programu (kwenye Mac) na ukurasa huu vinapatikana kwa lugha 18. Tafsiri zimefanywa ili kuwafikia watu wengi zaidi na kurahisisha matumizi, si kama kazi iliyokamilika: tunakaribisha maoni na masahihisho, pamoja na wazungumzaji asilia wanaotaka kuwajibika kwa lugha fulani. Tazama [Contributing](CONTRIBUTING.md#translations). Kwenye Windows, kwa sasa programu iko kwa Kikatalani; tafsiri zitakuja katika toleo lijalo. (macOS haina kiolesura cha Kiswahili; ili kuona programu kwa Kiswahili, chagua Kiswahili kwa programu hii katika System Settings → General → Language & Region.)
+Programu (kwenye Mac) na ukurasa huu vinapatikana kwa lugha 18. Tafsiri zimefanywa ili kuwafikia watu wengi zaidi na kurahisisha matumizi, si kama kazi iliyokamilika: tunakaribisha maoni na masahihisho, pamoja na wazungumzaji asilia wanaotaka kuwajibika kwa lugha fulani. Tazama [Contributing](CONTRIBUTING.md#translations). Kwenye Windows, kwa sasa programu iko kwa Kikatalani; tafsiri zitakuja katika toleo la baadaye. (macOS haina kiolesura cha Kiswahili; ili kuona programu kwa Kiswahili, chagua Kiswahili kwa programu hii katika System Settings → General → Language & Region.)
 
 ## Matumizi halali
 

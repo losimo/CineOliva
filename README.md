@@ -18,6 +18,7 @@ It is built on [yoinks](https://github.com/pablostanley/yoinks) and its engine, 
 - Choose a **folder** for each row, or one for all of them. Left empty, files go to **Downloads**.
 - YouTube links are cleaned up on their own: `…watch?v=XXXX&list=…&index=3` becomes `…watch?v=XXXX`.
 - **Copied links are added by themselves.** While the app is open, every video link you copy from YouTube, Vimeo, TikTok, Instagram, X and other well-known sites goes straight into the list. Other links are not added on their own, so the list stays clean, but you can still paste them by hand. You can switch it off with the **Add copied links** box.
+- **It tells you when there is a new version.** On start-up the app checks GitHub; if there is a newer version, a link appears at the bottom of the window. It does not download or change anything by itself.
 - The same app, with the same behaviour, on Windows 11 and on macOS (Apple Silicon and Intel).
 
 ## Download
@@ -62,7 +63,7 @@ Everything is downloaded from its official source. yt-dlp updates itself every t
 | Choose a folder | A name (`Concerts`) creates `Downloads/Concerts`. A full path (`D:\Videos`, `/Volumes/Disk/Videos`) is used as it is. |
 | Download | **Descarregar**. The **Estat** (status) column shows the percentage, the speed and the result. |
 
-> On a Mac the app uses your system language. On Windows it is in Catalan for now (the translations arrive in the next version), so the button names in this table are the Catalan ones.
+> On a Mac the app uses your system language. On Windows it is in Catalan for now (the translations will arrive in a later version), so the button names in this table are the Catalan ones.
 
 > **4K videos on a Mac:** YouTube's best quality is often AV1 or VP9, which QuickTime cannot always play. Use [IINA](https://iina.io) or [VLC](https://www.videolan.org).
 
