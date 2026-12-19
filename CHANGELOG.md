@@ -2,6 +2,11 @@
 
 Every release, newest first, a few lines each. Windows and macOS share the version number.
 
+## Unreleased (next: 1.3.0)
+
+- **New: notice of new versions.** On start-up the app asks GitHub which version is the latest. If there is a newer one, a highlighted link appears in the footer ("⬆ New version X: download it") and a line in the log; it opens the release page, with the downloads and what is new. It does not download or replace anything by itself, and it sends nothing about you or your downloads. Without a connection it says nothing.
+- The Mac zip keeps the same name in every release (`Descarregador-de-videos-macOS.zip`), so `releases/latest/download/…` links always point to the newest version.
+
 ## 1.2.0 (2026-12-19)
 
 - **New: copied links are added by themselves.** While the app is open, a video link copied in any other app (YouTube, Vimeo, TikTok, Instagram, X, Twitch, SoundCloud and other well-known sites) goes straight into the list. Other links are not added by themselves, to keep the list clean: paste them as before. A checkbox at the top turns it off; it is on every time the app opens. On macOS 15.4 or later the app checks that the clipboard holds a link before reading it, so macOS does not ask for permission and nothing else is read.

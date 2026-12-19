@@ -106,3 +106,7 @@
 "npm diu que ha instal·lat yoinks, però no es troba a %@" = "npm báo đã cài yoinks nhưng không có trong %@";
 "yoinks %@ instal·lat." = "Đã cài yoinks %@.";
 "La baixada de %1$@ ha fallat (HTTP %2$@)." = "Tải %1$@ thất bại (HTTP %2$@).";
+
+/* Versió nova */
+"Versió nova %@: baixa-la" = "Phiên bản mới %@: tải về";
+"Hi ha una versió nova (%1$@): %2$@" = "Đã có phiên bản mới (%1$@): %2$@";

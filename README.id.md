@@ -25,8 +25,8 @@ Buka **[Releases](https://github.com/losimo/CineOliva/releases/latest)** lalu un
 
 | Sistem | Berkas |
 |---|---|
-| Windows 11 | `DescarregadorVideos.exe` |
-| macOS 13+ | `Descarregador-de-videos-<versi>-macOS.zip` |
+| Windows 11 | [⬇ DescarregadorVideos.exe](https://github.com/losimo/CineOliva/releases/latest/download/DescarregadorVideos.exe) |
+| macOS 13+ | [⬇ Descarregador-de-videos-macOS.zip](https://github.com/losimo/CineOliva/releases/latest/download/Descarregador-de-videos-macOS.zip) |
 
 ## Pertama kali
 

@@ -189,6 +189,12 @@ struct ContentView: View {
         HStack {
             Link(L("Codi font: %@", "github.com/losimo/CineOliva"), destination: AppInfo.githubURL)
             Spacer()
+            if let u = model.update {
+                Link("⬆ " + L("Versió nova %@: baixa-la", u.version), destination: u.url)
+                    .fontWeight(.semibold)
+                    .tint(.accentColor)
+                Spacer()
+            }
             Link("☕ " + L("T'és útil? Convida'm a un cafè"), destination: AppInfo.coffeeURL)
         }
         .font(.caption)

@@ -106,3 +106,7 @@
 "npm diu que ha instal·lat yoinks, però no es troba a %@" = "npm сообщает, что установил yoinks, но его нет в %@";
 "yoinks %@ instal·lat." = "yoinks %@ установлен.";
 "La baixada de %1$@ ha fallat (HTTP %2$@)." = "Не удалось скачать %1$@ (HTTP %2$@).";
+
+/* Versió nova */
+"Versió nova %@: baixa-la" = "Новая версия %@: скачать";
+"Hi ha una versió nova (%1$@): %2$@" = "Доступна новая версия (%1$@): %2$@";

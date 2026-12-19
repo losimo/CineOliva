@@ -106,3 +106,7 @@
 "npm diu que ha instal·lat yoinks, però no es troba a %@" = "npm می‌گوید yoinks را نصب کرده، اما در %@ نیست";
 "yoinks %@ instal·lat." = "yoinks %@ نصب شد.";
 "La baixada de %1$@ ha fallat (HTTP %2$@)." = "دانلود %1$@ ناموفق بود (HTTP %2$@).";
+
+/* Versió nova */
+"Versió nova %@: baixa-la" = "نسخهٔ جدید %@: دانلود کنید";
+"Hi ha una versió nova (%1$@): %2$@" = "نسخهٔ جدیدی در دسترس است (%1$@): %2$@";

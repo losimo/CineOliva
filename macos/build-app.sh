@@ -42,7 +42,7 @@ printf 'APPL????' > "$APP/Contents/PkgInfo"
 # Signatura "ad hoc" (sense certificat): necessària perquè funcioni als Mac amb Apple Silicon
 codesign --force --deep --sign - "$APP"
 
-ZIP="dist/Descarregador-de-videos-$VERSION-macOS.zip"
+ZIP="dist/Descarregador-de-videos-macOS.zip"   # nom fix: els README hi enllacen amb releases/latest/download
 ditto -c -k --sequesterRsrc --keepParent "$APP" "$ZIP"
 echo "== Fet:"
 lipo -info "$APP/Contents/MacOS/$EXE"

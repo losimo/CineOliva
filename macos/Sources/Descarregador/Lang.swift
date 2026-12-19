@@ -16,5 +16,5 @@ func L(_ key: String, _ args: CVarArg...) -> String {
 /// quan l'idioma només s'ha triat per a aquesta app (Configuració → Idioma i regió → Apps).
 let appLayoutDirection: LayoutDirection = {
     let lang = Bundle.main.preferredLocalizations.first ?? "en"
-    return Locale.characterDirection(forLanguage: lang) == .rightToLeft ? .rightToLeft : .leftToRight
+    return Locale.Language(identifier: lang).characterDirection == .rightToLeft ? .rightToLeft : .leftToRight
 }()

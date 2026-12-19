@@ -25,8 +25,8 @@
 
 | सिस्टम | फ़ाइल |
 |---|---|
-| Windows 11 | `DescarregadorVideos.exe` |
-| macOS 13+ | `Descarregador-de-videos-<संस्करण>-macOS.zip` |
+| Windows 11 | [⬇ DescarregadorVideos.exe](https://github.com/losimo/CineOliva/releases/latest/download/DescarregadorVideos.exe) |
+| macOS 13+ | [⬇ Descarregador-de-videos-macOS.zip](https://github.com/losimo/CineOliva/releases/latest/download/Descarregador-de-videos-macOS.zip) |
 
 ## पहली बार
 

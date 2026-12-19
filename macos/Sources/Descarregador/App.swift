@@ -8,6 +8,7 @@ enum AppInfo {
     static let name = "Descarregador de vídeos"
     static let githubURL = URL(string: "https://github.com/losimo/CineOliva")!
     static let coffeeURL = URL(string: "https://buymeacoffee.com/albertsimo")!
+    static let latestReleaseAPI = URL(string: "https://api.github.com/repos/losimo/CineOliva/releases/latest")!
 }
 
 @MainActor
@@ -47,6 +48,7 @@ struct DescarregadorApp: App {
                     delegate.model = model
                     model.startSetup()
                     model.startClipboardWatch()
+                    model.checkForUpdate()
                     Capture.startIfRequested(model)
                 }
         }

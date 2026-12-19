@@ -111,3 +111,26 @@ enum Paths {
         return parts.reduce(downloads) { $0.appendingPathComponent($1, isDirectory: true) }
     }
 }
+
+enum Versions {
+    /// "v1.10.0" és més nova que "1.9.2"? Compara números, no text. El que va després d'un "-" no compta.
+    static func isNewer(_ candidate: String, than current: String) -> Bool {
+        func parts(_ v: String) -> [Int] {
+            var s = v.trimmingCharacters(in: .whitespaces)
+            if s.hasPrefix("v") || s.hasPrefix("V") { s.removeFirst() }
+            let core = s.split(separator: "-", maxSplits: 1, omittingEmptySubsequences: false).first ?? ""
+            return core.split(separator: ".", omittingEmptySubsequences: false).map { Int($0) ?? 0 }
+        }
+        let a = parts(candidate), b = parts(current)
+        for i in 0..<max(a.count, b.count) {
+            let x = i < a.count ? a[i] : 0, y = i < b.count ? b[i] : 0
+            if x != y { return x > y }
+        }
+        return false
+    }
+
+    /// Només s'obren pàgines del projecte, encara que GitHub tornés una altra cosa
+    static func isProjectPage(_ url: String) -> Bool {
+        url.hasPrefix("https://github.com/losimo/CineOliva/")
+    }
+}

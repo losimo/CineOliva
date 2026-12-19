@@ -25,8 +25,8 @@ Vào **[Releases](https://github.com/losimo/CineOliva/releases/latest)** và t�
 
 | Hệ điều hành | Tệp |
 |---|---|
-| Windows 11 | `DescarregadorVideos.exe` |
-| macOS 13+ | `Descarregador-de-videos-<phiên bản>-macOS.zip` |
+| Windows 11 | [⬇ DescarregadorVideos.exe](https://github.com/losimo/CineOliva/releases/latest/download/DescarregadorVideos.exe) |
+| macOS 13+ | [⬇ Descarregador-de-videos-macOS.zip](https://github.com/losimo/CineOliva/releases/latest/download/Descarregador-de-videos-macOS.zip) |
 
 ## Lần đầu tiên
 

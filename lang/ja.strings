@@ -106,3 +106,7 @@
 "npm diu que ha instal·lat yoinks, però no es troba a %@" = "npmはyoinksをインストールしたと言っていますが、%@ にありません";
 "yoinks %@ instal·lat." = "yoinks %@ をインストールしました。";
 "La baixada de %1$@ ha fallat (HTTP %2$@)." = "%1$@ のダウンロードに失敗しました（HTTP %2$@）。";
+
+/* Versió nova */
+"Versió nova %@: baixa-la" = "新しいバージョン %@：ダウンロード";
+"Hi ha una versió nova (%1$@): %2$@" = "新しいバージョンがあります（%1$@）：%2$@";

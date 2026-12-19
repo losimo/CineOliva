@@ -48,6 +48,11 @@ private struct Job {
     let dir: URL
 }
 
+struct UpdateInfo: Equatable {
+    let version: String
+    let url: URL
+}
+
 /// Comptador compartit amb els callbacks de sortida dels processos
 private final class Counter: @unchecked Sendable { var value = 0 }
 
@@ -63,6 +68,9 @@ final class AppModel: ObservableObject {
     @Published var watchClipboard = true {
         didSet { if watchClipboard { lastClipboardChange = NSPasteboard.general.changeCount } }
     }
+
+    /// Versió més nova publicada a GitHub, si n'hi ha
+    @Published var update: UpdateInfo?
 
     private(set) var tools: Tools?
     private var lastClipboardChange = NSPasteboard.general.changeCount
@@ -82,6 +90,29 @@ final class AppModel: ObservableObject {
         log += s + "\n"
         if log.utf8.count > 120_000 { log = String(log.suffix(80_000)) }
         LogFile.write(s)
+    }
+
+    // MARK: - Versió nova
+
+    /// Pregunta a GitHub quina és l'última versió. Només avisa: no baixa ni canvia res.
+    /// No s'hi envia res de l'usuari ni de les descàrregues.
+    func checkForUpdate() {
+        if UserDefaults.standard.string(forKey: "CineOlivaCaptura") != nil { return }   // captures sempre iguals
+        Task {
+            var req = URLRequest(url: AppInfo.latestReleaseAPI, timeoutInterval: 15)
+            req.setValue("application/vnd.github+json", forHTTPHeaderField: "Accept")
+            req.setValue("CineOliva/\(AppInfo.version)", forHTTPHeaderField: "User-Agent")
+            guard let r = try? await URLSession.shared.data(for: req),
+                  (r.1 as? HTTPURLResponse)?.statusCode == 200,
+                  let j = (try? JSONSerialization.jsonObject(with: r.0)) as? [String: Any],
+                  let tag = j["tag_name"] as? String,
+                  let page = j["html_url"] as? String, Versions.isProjectPage(page),
+                  let url = URL(string: page),
+                  Versions.isNewer(tag, than: AppInfo.version) else { return }
+            let v = tag.hasPrefix("v") ? String(tag.dropFirst()) : tag
+            update = UpdateInfo(version: v, url: url)
+            appendLog(L("Hi ha una versió nova (%1$@): %2$@", v, page))
+        }
     }
 
     // MARK: - Dependències

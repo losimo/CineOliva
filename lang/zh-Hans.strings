@@ -106,3 +106,7 @@
 "npm diu que ha instal·lat yoinks, però no es troba a %@" = "npm 显示已安装 yoinks，但在 %@ 中找不到";
 "yoinks %@ instal·lat." = "yoinks %@ 已安装。";
 "La baixada de %1$@ ha fallat (HTTP %2$@)." = "下载 %1$@ 失败（HTTP %2$@）。";
+
+/* Versió nova */
+"Versió nova %@: baixa-la" = "新版本 %@：点击下载";
+"Hi ha una versió nova (%1$@): %2$@" = "有新版本可用（%1$@）：%2$@";

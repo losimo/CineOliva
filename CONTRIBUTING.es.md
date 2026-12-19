@@ -33,7 +33,7 @@ Esto no se negocia con una pull request:
 2. **Windows y macOS funcionan igual.** Un cambio en cómo se limpian los enlaces, cómo se eligen las carpetas o qué opciones de yt-dlp se usan va a las dos aplicaciones en la misma pull request, con su prueba en ambas.
 3. **Ninguna contraseña si no es inevitable.** En macOS todo se instala en las carpetas del usuario. En Windows solo el instalador de Node.js pide permiso de administrador.
 4. **Las dependencias vienen de sus fuentes oficiales, en tiempo de ejecución.** Ningún binario en el repositorio ni dentro de la aplicación: yoinks, yt-dlp, FFmpeg y Node.js se descargan la primera vez que se abre.
-5. **No sale nada del ordenador** aparte de lo necesario para descargar los vídeos y las dependencias. Sin telemetría, sin analíticas, sin cuentas.
+5. **No sale nada del ordenador** aparte de lo necesario para descargar los vídeos y las dependencias, y una consulta anónima a GitHub al abrirse para saber si hay una versión nueva. Sin telemetría, sin analíticas, sin cuentas.
 
 ## Cambios que siempre necesitan una incidencia antes
 
@@ -106,6 +106,7 @@ dotnet run -c Release --project windows/eines/pscheck -- windows/DescarregadorVi
 dotnet run -c Release --project windows/eines/pstest -- windows/DescarregadorVideos.ps1 Get-CleanUrl windows/eines/pstest/proves-cleanurl.ps1
 dotnet run -c Release --project windows/eines/pstest -- windows/DescarregadorVideos.ps1 Q windows/eines/pstest/proves-quote.ps1   # Mac/Linux (/usr/bin/printf)
 dotnet run -c Release --project windows/eines/pstest -- windows/DescarregadorVideos.ps1 Test-AutoAddUrl windows/eines/pstest/proves-autoadd.ps1
+dotnet run -c Release --project windows/eines/pstest -- windows/DescarregadorVideos.ps1 Test-NewerVersion windows/eines/pstest/proves-versions.ps1
 
 # macOS: limpieza de enlaces y carpetas de destino
 python3 lang/comprova.py

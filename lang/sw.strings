@@ -106,3 +106,7 @@
 "npm diu que ha instal·lat yoinks, però no es troba a %@" = "npm inasema imesakinisha yoinks, lakini haipo katika %@";
 "yoinks %@ instal·lat." = "yoinks %@ imesakinishwa.";
 "La baixada de %1$@ ha fallat (HTTP %2$@)." = "Kupakua %1$@ kumeshindikana (HTTP %2$@).";
+
+/* Versió nova */
+"Versió nova %@: baixa-la" = "Toleo jipya %@: pakua";
+"Hi ha una versió nova (%1$@): %2$@" = "Toleo jipya linapatikana (%1$@): %2$@";

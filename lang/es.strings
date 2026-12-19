@@ -106,3 +106,7 @@
 "npm diu que ha instal·lat yoinks, però no es troba a %@" = "npm dice que ha instalado yoinks, pero no está en %@";
 "yoinks %@ instal·lat." = "yoinks %@ instalado.";
 "La baixada de %1$@ ha fallat (HTTP %2$@)." = "La descarga de %1$@ ha fallado (HTTP %2$@).";
+
+/* Versió nova */
+"Versió nova %@: baixa-la" = "Versión nueva %@: descárgala";
+"Hi ha una versió nova (%1$@): %2$@" = "Hay una versión nueva (%1$@): %2$@";

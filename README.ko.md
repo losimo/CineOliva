@@ -25,8 +25,8 @@ YouTube를 비롯한 1,800개 이상의 사이트에서 여러 동영상을 한 
 
 | 시스템 | 파일 |
 |---|---|
-| Windows 11 | `DescarregadorVideos.exe` |
-| macOS 13+ | `Descarregador-de-videos-<버전>-macOS.zip` |
+| Windows 11 | [⬇ DescarregadorVideos.exe](https://github.com/losimo/CineOliva/releases/latest/download/DescarregadorVideos.exe) |
+| macOS 13+ | [⬇ Descarregador-de-videos-macOS.zip](https://github.com/losimo/CineOliva/releases/latest/download/Descarregador-de-videos-macOS.zip) |
 
 ## 처음 사용할 때
 

@@ -507,6 +507,20 @@ function Get-CleanUrl([string]$url) {
 # Una portada, un perfil o una cerca no hi encaixen, i així no embruten la cua.
 # (La mateixa taula que autoSites a macos/Sources/Descarregador/UrlTools.swift.)
 # La primera web que coincideix decideix: per això els subdominis concrets van primer.
+# "v1.10.0" és més nova que "1.9.2"? Compara números, no text. El que va després d'un "-" no compta.
+# (La mateixa regla que Versions.isNewer a macos/Sources/Descarregador/UrlTools.swift.)
+function Test-NewerVersion([string]$candidate, [string]$current) {
+    $a = @(); $b = @()
+    foreach ($p in (($candidate.Trim() -replace '^[vV]', '') -replace '-.*$', '').Split('.')) { $x = 0; [void][int]::TryParse($p, [ref]$x); $a += $x }
+    foreach ($p in (($current.Trim() -replace '^[vV]', '') -replace '-.*$', '').Split('.')) { $x = 0; [void][int]::TryParse($p, [ref]$x); $b += $x }
+    for ($i = 0; $i -lt [Math]::Max($a.Count, $b.Count); $i++) {
+        $x = 0; if ($i -lt $a.Count) { $x = $a[$i] }
+        $y = 0; if ($i -lt $b.Count) { $y = $b[$i] }
+        if ($x -ne $y) { return ($x -gt $y) }
+    }
+    return $false
+}
+
 # L'enllaç (ja netejat) és d'un vídeo d'una web coneguda? Només aquests s'afegeixen sols.
 function Test-AutoAddUrl([string]$url) {
     $autoSites = @(
@@ -790,6 +804,45 @@ $lnkGithub = New-FooterLink "Codi font: github.com/losimo/CineOliva" $script:git
 $lnkCoffee = New-FooterLink "☕ T'és útil? Convida'm a un cafè" $script:coffeeUrl 'Right'
 $footer.Controls.Add($lnkGithub)
 $footer.Controls.Add($lnkCoffee)
+# Al mig, només si GitHub té una versió més nova (vegeu Start-UpdateCheck)
+$lnkUpdate = New-FooterLink '' $script:githubUrl 'Fill'
+$lnkUpdate.AutoSize = $false
+$lnkUpdate.TextAlign = [System.Drawing.ContentAlignment]::TopCenter
+$lnkUpdate.LinkColor = [System.Drawing.Color]::FromArgb(0, 102, 204)
+$lnkUpdate.Font = New-Object System.Drawing.Font($lnkUpdate.Font, [System.Drawing.FontStyle]::Bold)
+$lnkUpdate.Visible = $false
+$footer.Controls.Add($lnkUpdate)
+$lnkUpdate.BringToFront()   # Fill ocupa l'espai que deixen els altres dos
+
+# Pregunta a GitHub quina és l'última versió. Només avisa: no baixa ni canvia res,
+# i no s'hi envia res de l'usuari ni de les descàrregues. Si no hi ha xarxa, no diu res.
+$script:latestReleaseApi = 'https://api.github.com/repos/losimo/CineOliva/releases/latest'
+function Start-UpdateCheck {
+    try {
+        $wc = New-Object System.Net.WebClient
+        $wc.Headers['User-Agent'] = "CineOliva/$script:AppVersion"
+        $wc.Headers['Accept'] = 'application/vnd.github+json'
+        $wc.Encoding = [System.Text.Encoding]::UTF8
+        # Es crida des del fil de la finestra, així que la resposta torna a aquest mateix fil
+        $wc.Add_DownloadStringCompleted({
+            param($s, $e)
+            try {
+                if ($e.Error -or $e.Cancelled) { return }
+                $j = $e.Result | ConvertFrom-Json
+                $tag = [string]$j.tag_name; $page = [string]$j.html_url
+                if (-not $page.StartsWith('https://github.com/losimo/CineOliva/')) { return }   # només pàgines del projecte
+                if (Test-NewerVersion $tag $script:AppVersion) {
+                    $v = $tag -replace '^[vV]', ''
+                    $lnkUpdate.Text = "⬆ Versió nova $($v): baixa-la"
+                    $lnkUpdate.Tag = $page
+                    $lnkUpdate.Visible = $true
+                    Write-Log "Hi ha una versió nova ($v): $page"
+                }
+            } catch { } finally { $s.Dispose() }
+        })
+        $wc.DownloadStringAsync([Uri]$script:latestReleaseApi)
+    } catch { }
+}
 
 $bottom.Controls.Add($txtLog)
 $bottom.Controls.Add($actions)
@@ -1027,6 +1080,7 @@ $form.Add_Shown({
     $script:lastClipMark = Get-ClipboardMark   # el que ja hi havia abans d'obrir no compta
     $clipTimer.Start()
     Start-Setup
+    Start-UpdateCheck
 })
 
 try {

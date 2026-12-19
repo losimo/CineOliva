@@ -106,3 +106,7 @@
 "npm diu que ha instal·lat yoinks, però no es troba a %@" = "npm yoinks'in kurulduğunu söylüyor ama %@ içinde yok";
 "yoinks %@ instal·lat." = "yoinks %@ kuruldu.";
 "La baixada de %1$@ ha fallat (HTTP %2$@)." = "%1$@ indirilemedi (HTTP %2$@).";
+
+/* Versió nova */
+"Versió nova %@: baixa-la" = "Yeni sürüm %@: indir";
+"Hi ha una versió nova (%1$@): %2$@" = "Yeni bir sürüm var (%1$@): %2$@";

@@ -106,3 +106,7 @@
 "npm diu que ha instal·lat yoinks, però no es troba a %@" = "npm은 yoinks를 설치했다고 하지만 %@에 없습니다";
 "yoinks %@ instal·lat." = "yoinks %@ 설치됨.";
 "La baixada de %1$@ ha fallat (HTTP %2$@)." = "%1$@ 다운로드에 실패했습니다(HTTP %2$@).";
+
+/* Versió nova */
+"Versió nova %@: baixa-la" = "새 버전 %@: 다운로드";
+"Hi ha una versió nova (%1$@): %2$@" = "새 버전이 있습니다(%1$@): %2$@";

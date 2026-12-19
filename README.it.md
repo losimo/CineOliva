@@ -26,8 +26,8 @@ Vai su **[Releases](https://github.com/losimo/CineOliva/releases/latest)** e sca
 
 | Sistema | File |
 |---|---|
-| Windows 11 | `DescarregadorVideos.exe` |
-| macOS 13 o successivo | `Descarregador-de-videos-<versione>-macOS.zip` |
+| Windows 11 | [⬇ DescarregadorVideos.exe](https://github.com/losimo/CineOliva/releases/latest/download/DescarregadorVideos.exe) |
+| macOS 13 o successivo | [⬇ Descarregador-de-videos-macOS.zip](https://github.com/losimo/CineOliva/releases/latest/download/Descarregador-de-videos-macOS.zip) |
 
 ## La prima volta
 

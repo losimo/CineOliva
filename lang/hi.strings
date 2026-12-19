@@ -106,3 +106,7 @@
 "npm diu que ha instal·lat yoinks, però no es troba a %@" = "npm कहता है कि yoinks इंस्टॉल हो गया, लेकिन वह %@ में नहीं है";
 "yoinks %@ instal·lat." = "yoinks %@ इंस्टॉल हो गया।";
 "La baixada de %1$@ ha fallat (HTTP %2$@)." = "%1$@ डाउनलोड नहीं हो सका (HTTP %2$@)।";
+
+/* Versió nova */
+"Versió nova %@: baixa-la" = "नया संस्करण %@: डाउनलोड करें";
+"Hi ha una versió nova (%1$@): %2$@" = "नया संस्करण उपलब्ध है (%1$@): %2$@";

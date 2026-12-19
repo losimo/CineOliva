@@ -44,5 +44,14 @@ import Foundation
         var oka = 0
         for (u, esperat) in casosAuto { if UrlTools.isAutoAddable(u) == esperat { oka += 1 } else { print("FALLA auto: \(u) → \(!esperat)") } }
         print("\(oka) de \(casosAuto.count) proves d'enllaços copiats correctes")
+
+        // Versió nova?
+        let cv: [(String, String, Bool)] = [("v1.3.0", "1.2.0", true), ("1.2.0", "1.2.0", false), ("v1.10.0", "1.9.9", true),
+            ("1.2", "1.2.0", false), ("1.2.1", "1.2", true), ("v1.1.9", "1.2.0", false), ("2.0.0-beta", "1.9.0", true),
+            ("", "1.2.0", false), ("no", "1.2.0", false), ("V1.2.0 ", "1.2.0", false)]
+        var okv = 0
+        for (a, b, esperat) in cv { if Versions.isNewer(a, than: b) == esperat { okv += 1 } else { print("FALLA versió \(a) > \(b)") } }
+        let pag = Versions.isProjectPage("https://github.com/losimo/CineOliva/releases/tag/v1.3.0") && !Versions.isProjectPage("https://evil.example/x") && !Versions.isProjectPage("https://github.com/losimo/CineOliva.evil/x")
+        print("\(okv) de \(cv.count) proves de versions correctes" + (pag ? "" : " · FALLA pàgina del projecte"))
     }
 }
